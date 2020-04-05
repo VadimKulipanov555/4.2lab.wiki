@@ -1,6 +1,6 @@
 Welcome to the 4.2lab wiki!
 # Добро пожаловать на Uno Night вики!
-скриншот
+![](https://user-images.githubusercontent.com/62008952/78473183-3abbf000-7747-11ea-8a84-228fbe67ddb6.png)
 ## Управление
 В этой игре вам необходимо двигать мышкой нажимая на карты.
 ## Цель
