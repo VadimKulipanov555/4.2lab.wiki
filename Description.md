@@ -27,5 +27,6 @@
 ## Победа
 ![](https://user-images.githubusercontent.com/62008952/78473622-bb302000-774a-11ea-8767-29261a7b0eff.png)
 ## Обозначение, что ты почти выиграл, нужно сказать UNO
-https://user-images.githubusercontent.com/62008952/78473743-912b2d80-774b-11ea-8e2b-084a2ddf72c0.png
+![](https://user-images.githubusercontent.com/62008952/78473743-912b2d80-774b-11ea-8e2b-084a2ddf72c0.png)
 ## Проигрыш
+![](https://user-images.githubusercontent.com/62008952/78473777-dd766d80-774b-11ea-80a6-364379b09374.png)
